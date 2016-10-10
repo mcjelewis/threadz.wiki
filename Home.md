@@ -1,32 +1,21 @@
 # Threadz v2
 ## New Pages
-preferences.php
-
-functionsLMS.php
+* preferences.php
+* functionsLMS.php
+* images/orange-dot1.png
+* images/orange-dot2.png
+* images/blue-dot1.png
+* images/blue-dot2.png
 
 ## Updated pages
 
-functions.php
-
-help.php
-
-images/orange-dot1.png
-
-images/orange-dot2.png
-
-images/blue-dot1.png
-
-images/blue-dot2.png
-
-launch.php
-
-lib/js/d3/d3-visuals.js
-
-lms/canvas-data.php
-
-threadz.php
-
-tokenAuth.php
+* functions.php
+* help.php
+* launch.php
+* lib/js/d3/d3-visuals.js
+* lms/canvas-data.php
+* threadz.php
+* tokenAuth.php
 
 ## Changes
 
